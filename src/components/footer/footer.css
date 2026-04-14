@@ -1,0 +1,109 @@
+.footer-master-container {
+  width: 100%;
+  background: #2f3b2f;
+  color: #f4efe3;
+  padding: 50px 20px 20px;
+  box-sizing: border-box;
+}
+
+.footer-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #f4efe3;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #dcd6c8;
+  margin-bottom: 14px;
+}
+
+.footer-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #dcd6c8;
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.footer-link:hover {
+  color: #c8a96a;
+  transform: translateX(2px);
+}
+
+.footer-hours {
+  font-size: 0.95rem;
+  color: #dcd6c8;
+  line-height: 1.8;
+}
+
+.footer-hours-note {
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255,255,255,0.15);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #bfb8a8;
+  font-style: italic;
+  max-width: 260px;
+}
+
+.footer-bottom {
+  margin-top: 30px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  text-align: center;
+  font-size: 0.85rem;
+  color: #bfb8a8;
+}
+
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .footer-section {
+    text-align: left;
+  }
+
+  .footer-title {
+    font-size: 1.1rem;
+  }
+
+  .footer-link,
+  .footer-item,
+  .footer-hours {
+    font-size: 0.92rem;
+  }
+
+  .footer-hours-note {
+    font-size: 0.8rem;
+  }
+
+  .footer-bottom {
+    font-size: 0.8rem;
+  }
+}

@@ -1,0 +1,174 @@
+.menu-master-container {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #f8f5ef, #ffffff);
+  padding: 50px 20px 70px;
+  box-sizing: border-box;
+}
+
+.menu-hero {
+  max-width: 1100px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.menu-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #2f2f2f;
+  margin: 0 0 12px;
+  letter-spacing: 0.5px;
+}
+
+.menu-subtitle {
+  font-size: 1.05rem;
+  color: #666;
+  margin: 0;
+}
+
+.menu-sections {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 38px;
+}
+
+.menu-section {
+  background-color: #ffffff;
+  border-radius: 18px;
+  padding: 26px 26px 18px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.07);
+  border: 1px solid #eee7dc;
+}
+
+.menu-section-header {
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #e7d8c2;
+}
+
+.menu-section-header h2 {
+  margin: 0;
+  font-size: 1.6rem;
+  color: #8b6f47;
+  font-weight: 700;
+}
+
+.menu-items {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.menu-item-card {
+  padding: 16px 0;
+  border-bottom: 1px solid #ececec;
+}
+
+.menu-item-card:last-child {
+  border-bottom: none;
+  padding-bottom: 6px;
+}
+
+.menu-item-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 18px;
+  margin-bottom: 8px;
+}
+
+.menu-item-title {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #2f2f2f;
+  line-height: 1.4;
+}
+
+.menu-item-price {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #8b6f47;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.menu-item-desc {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: #555;
+  max-width: 900px;
+}
+
+@media (max-width: 900px) {
+  .menu-master-container {
+    padding: 40px 16px 60px;
+  }
+
+  .menu-title {
+    font-size: 2.5rem;
+  }
+
+  .menu-section {
+    padding: 22px 20px 14px;
+  }
+
+  .menu-section-header h2 {
+    font-size: 1.45rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .menu-title {
+    font-size: 2rem;
+  }
+
+  .menu-subtitle {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  .menu-sections {
+    gap: 24px;
+  }
+
+  .menu-section {
+    border-radius: 14px;
+    padding: 18px 16px 12px;
+  }
+
+  .menu-section-header {
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+  }
+
+  .menu-section-header h2 {
+    font-size: 1.25rem;
+  }
+
+  .menu-item-card {
+    padding: 14px 0;
+  }
+
+  .menu-item-top-row {
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 6px;
+  }
+
+  .menu-item-title {
+    font-size: 1rem;
+  }
+
+  .menu-item-price {
+    font-size: 0.98rem;
+  }
+
+  .menu-item-desc {
+    font-size: 0.92rem;
+    line-height: 1.55;
+  }
+}
